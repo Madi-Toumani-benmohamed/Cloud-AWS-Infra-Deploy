@@ -32,3 +32,21 @@ override.tf.json
 # Ignore CLI configuration files
 .terraformrc
 terraform.rc
+
+# Secrets / clés privées — ne jamais versionner
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+.env
+.env.*
+
+# Archives (peuvent contenir clés, .git, tfstate)
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Plans Terraform
+*.tfplan
